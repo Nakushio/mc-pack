@@ -1,0 +1,11 @@
+name = "nakushio-mods"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "593d259664da523ba089ce7859e79692f912d4873bc75b1ac5339c538056c8cf"
+
+[versions]
+minecraft = "1.20.1"
+forge = "47.4.28"

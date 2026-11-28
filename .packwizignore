@@ -1,0 +1,4 @@
+# Files here are not listed in index.toml (gitignore-style, one per line)
+README*
+LICENSE*
+*.md
