@@ -25,6 +25,21 @@ hash = "e3dd03e7fec88831974857e2cdded54dd5c5bdcaa3f6d6248c2800e82db4dd41"
 metafile = true
 
 [[files]]
+file = "mods/embeddium.pw.toml"
+hash = "5ec0c37f3f4ad07a40c10376668bca80334ddb7ad2bab06eb4de8f7aac339c8e"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "b029a0376e3d2c81c7bf4de2429b6ae3004698f8d71110413122f3f302750186"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "a685d362a71c6cb08abf4bdd6306620df958c0bb07a211fdfdc9cb02f9463371"
+metafile = true
+
+[[files]]
 file = "mods/ikkatsuhakai-axe.pw.toml"
 hash = "8626a8314712af164979d11dd824a17716233dd17defb21cddb2da56b5f76c17"
 metafile = true
@@ -52,6 +67,11 @@ metafile = true
 [[files]]
 file = "mods/libipn.pw.toml"
 hash = "5a98133891a72e041e37bc235e86d495e488387f1628fc1377e6b5169dfbb8bd"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "4e1d0b61091b9d9691b092d9419fa8af48de17ff9f7d81d62bd77633784f9fab"
 metafile = true
 
 [[files]]
