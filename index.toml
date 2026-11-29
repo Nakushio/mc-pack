@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/cutallsmp-common.toml"
+hash = "0b94400b455019d88dbf1a7a97f87aba6ef2ef873aa941f7e321c4ad0024f944"
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "4e81241ba2da06f425efc5e09fb6b38470125c1581c39e1310c5843a0b96ec76"
 metafile = true
@@ -48,6 +52,11 @@ metafile = true
 [[files]]
 file = "mods/libipn.pw.toml"
 hash = "5a98133891a72e041e37bc235e86d495e488387f1628fc1377e6b5169dfbb8bd"
+metafile = true
+
+[[files]]
+file = "mods/slashblade-resharped.pw.toml"
+hash = "1b5702dd37a3a564f7e5be0f0304c3a8801214606d1af841dd1024e08a479b26"
 metafile = true
 
 [[files]]

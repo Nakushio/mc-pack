@@ -1,0 +1,29 @@
+
+#net.minecraft.scalar.cutall.mod_CutAllSMP
+[configuration]
+	#String: "iron_axe, wooden_axe, stone_axe, diamond_axe, golden_axe, netherite_axe"
+	itemIds = "iron_axe, wooden_axe, stone_axe, diamond_axe, golden_axe, netherite_axe,twilightforest:ironwood_axe,twilightforest:steeleaf_axe,twilightforest:knightmetal_axe,twilightforest:gold_minotaur_axe,twilightforest:diamond_minotaur_axe,slashblade:slashblade,slashblade:slashblade_wood,slashblade:slashblade_bamboo,slashblade:slashblade_silverbamboo,slashblade:slashblade_white"
+	#String: "oak_log,spruce_log,birch_log,jungle_log,acacia_log,dark_oak_log,stripped_spruce_log,stripped_birch_log,stripped_jungle_log,stripped_acacia_log,stripped_dark_oak_log,stripped_oak_log,oak_wood,spruce_wood,birch_wood,jungle_wood,acacia_wood,dark_oak_wood,stripped_oak_wood,stripped_spruce_wood,stripped_birch_wood,stripped_jungle_wood,stripped_acacia_wood,stripped_dark_oak_wood,crimson_stem,warped_stem,crimson_hyphae,warped_hyphae"
+	blockIds = "oak_log,spruce_log,birch_log,jungle_log,acacia_log,dark_oak_log,stripped_spruce_log,stripped_birch_log,stripped_jungle_log,stripped_acacia_log,stripped_dark_oak_log,stripped_oak_log,oak_wood,spruce_wood,birch_wood,jungle_wood,acacia_wood,dark_oak_wood,stripped_oak_wood,stripped_spruce_wood,stripped_birch_wood,stripped_jungle_wood,stripped_acacia_wood,stripped_dark_oak_wood,crimson_stem,warped_stem,crimson_hyphae,warped_hyphae,twilightforest:twilight_oak_log,twilightforest:twilight_oak_wood,twilightforest:stripped_twilight_oak_log,twilightforest:stripped_twilight_oak_wood,twilightforest:canopy_log,twilightforest:canopy_wood,twilightforest:stripped_canopy_log,twilightforest:stripped_canopy_wood,twilightforest:mangrove_log,twilightforest:mangrove_wood,twilightforest:stripped_mangrove_log,twilightforest:stripped_mangrove_wood,twilightforest:dark_log,twilightforest:dark_wood,twilightforest:stripped_dark_log,twilightforest:stripped_dark_wood,twilightforest:time_log,twilightforest:time_wood,twilightforest:stripped_time_log,twilightforest:stripped_time_wood,twilightforest:transformation_log,twilightforest:transformation_wood,twilightforest:stripped_transformation_log,twilightforest:stripped_transformation_wood,twilightforest:mining_log,twilightforest:mining_wood,twilightforest:stripped_mining_log,twilightforest:stripped_mining_wood,twilightforest:sorting_log,twilightforest:sorting_wood,twilightforest:stripped_sorting_log,twilightforest:stripped_sorting_wood,twilightforest:cinder_log,twilightforest:cinder_wood,twilightforest:giant_log"
+	#String: "oak_leaves,spruce_leaves,birch_leaves,jungle_leaves,acacia_leaves,dark_oak_leaves"
+	leavesIds = "oak_leaves,spruce_leaves,birch_leaves,jungle_leaves,acacia_leaves,dark_oak_leaves,twilightforest:twilight_oak_leaves,twilightforest:canopy_leaves,twilightforest:mangrove_leaves,twilightforest:dark_leaves,twilightforest:time_leaves,twilightforest:transformation_leaves,twilightforest:mining_leaves,twilightforest:sorting_leaves,twilightforest:rainbow_oak_leaves,twilightforest:hardened_dark_leaves"
+	#String: ""
+	nondestructiveItemIDs = ""
+	#Integer: 3
+	leavesRange = 3
+	#String: "KEY_C"
+	Key = "KEY_C"
+	#Integer: 0
+	Limiter = 0
+	#Integer: 0
+	#0:not decrease durability 1,2:decrease durability(1=until whole blocks 2=until break an item)
+	Durability = 0
+	#Boolean: true
+	DropGather = true
+	#Boolean: false
+	DestroyUnder = false
+	#Boolean: true
+	StartMode = true
+	#String: "mod_cutall"
+	channelName = "mod_cutall"
+
