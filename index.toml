@@ -1,8 +1,23 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "4e81241ba2da06f425efc5e09fb6b38470125c1581c39e1310c5843a0b96ec76"
+metafile = true
+
+[[files]]
 file = "mods/break-all-of-the-same-block-and-more.pw.toml"
 hash = "2299c6e362bf37c920008b1b11ac09f670eefc6b76701db4d37f0caf356c8f73"
+metafile = true
+
+[[files]]
+file = "mods/building-wands.pw.toml"
+hash = "9481b6c2982e3498eacb1cfa7efc376a2f37d6c3c11769a3ab18f0a48f40a0f6"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "e3dd03e7fec88831974857e2cdded54dd5c5bdcaa3f6d6248c2800e82db4dd41"
 metafile = true
 
 [[files]]
@@ -13,6 +28,16 @@ metafile = true
 [[files]]
 file = "mods/inventory-profiles-next.pw.toml"
 hash = "e87e55d35c6a335f35329b1356c8c40589f6b955b4933614f03d6c8b747f1476"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "7ffe94c2daa8151edea01fccefaa2bbb87e648d92dd0ca9ae485880053e50e20"
+metafile = true
+
+[[files]]
+file = "mods/journeymap.pw.toml"
+hash = "8fa975179d11de759408c8ddc104759055f8f016b8f7b7b75d7162ff767b95bc"
 metafile = true
 
 [[files]]

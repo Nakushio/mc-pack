@@ -1,0 +1,13 @@
+name = "Building Wands"
+filename = "BuildingWands-mc1.20.1-2.6.9-release.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XkisZUfp/versions/PpaL5EI3/BuildingWands-mc1.20.1-2.6.9-release.jar"
+hash-format = "sha512"
+hash = "2fec7f72ddb9c27a2640360639a7a1935326f99e574cece4febfb2a3062acd4c6d30ce1d21c74a84d9497b221cb2dcfe5603373d155fea6f8150b550e798e2ba"
+
+[update]
+[update.modrinth]
+mod-id = "XkisZUfp"
+version = "PpaL5EI3"
