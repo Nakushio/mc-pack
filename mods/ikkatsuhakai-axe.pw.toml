@@ -1,0 +1,13 @@
+name = "IkkatsuHakai Axe"
+filename = "[1.20.1][forge47.1.0]mod_CutAllSMP_v2.5.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4a68a84e5be2181524818b3d84c877cbaeae9411"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4684287
+project-id = 419843

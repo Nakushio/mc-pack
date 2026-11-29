@@ -1,6 +1,46 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/break-all-of-the-same-block-and-more.pw.toml"
+hash = "2299c6e362bf37c920008b1b11ac09f670eefc6b76701db4d37f0caf356c8f73"
+metafile = true
+
+[[files]]
+file = "mods/ikkatsuhakai-axe.pw.toml"
+hash = "8626a8314712af164979d11dd824a17716233dd17defb21cddb2da56b5f76c17"
+metafile = true
+
+[[files]]
+file = "mods/inventory-profiles-next.pw.toml"
+hash = "e87e55d35c6a335f35329b1356c8c40589f6b955b4933614f03d6c8b747f1476"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "75e4f60939c51a401a87b20d310269b09bc1af1930f81c7820d54b94e777e9f8"
+metafile = true
+
+[[files]]
+file = "mods/libipn.pw.toml"
+hash = "5a98133891a72e041e37bc235e86d495e488387f1628fc1377e6b5169dfbb8bd"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "3371f56ba0bf4db16d72a8e1e3ed9e805ef288269d836972bc79ff110899451d"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "985e7b112e8a2f0f8b2d27ce8b20b95153fb902935bd1715143f7c8b298c04b0"
+metafile = true
+
+[[files]]
+file = "mods/storagedrawers.pw.toml"
+hash = "7d8f3a08fd4332475ce3930c7fd775c6cfc044ef8c81b8368fbd7bd19ead2012"
+metafile = true
+
+[[files]]
 file = "mods/the-twilight-forest.pw.toml"
 hash = "d1f859de9867b7433305aef1631aa22a436a4c3924474a21c0a22ab5f2093c04"
 metafile = true
