@@ -1,0 +1,13 @@
+name = "[TACZ]classics reborn (CCRP)"
+filename = "1.20.1Forge-TACZ1.2.0-Arcana1.4.2-CCRP_1.1.7_hotfix4.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "09fad5974d70c64728c36c3d1d13f5a5d4ef21dc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9629324
+project-id = 1079169

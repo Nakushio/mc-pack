@@ -1,0 +1,13 @@
+name = "[TacZ]Alex Kim's Gunpack Gun pack"
+filename = "AlexKim-s_gun_pack-V15.07.69_TACZ1.2.0.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "82ca1d73071129f8c8485b4337099ef0509172a4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9696677
+project-id = 1220585

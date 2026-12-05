@@ -1,0 +1,13 @@
+name = "[TaCZ] Charge into battle:Reboot Pack"
+filename = "TaCZ1.2.0-Arcana1.4.2-LR-CIBR_GunsPack_v0.4_1.20.1_forge_hotfix.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "246bd427667ac2d05a0ca373988bfe5162682100"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9946884
+project-id = 1075478

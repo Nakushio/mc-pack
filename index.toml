@@ -14,6 +14,11 @@ hash = "4e81241ba2da06f425efc5e09fb6b38470125c1581c39e1310c5843a0b96ec76"
 metafile = true
 
 [[files]]
+file = "mods/bossesrise.pw.toml"
+hash = "ee892fd4cbe8b81cc7cb59c7238029b1053a157f76a0e7c0b0315b176fb18a86"
+metafile = true
+
+[[files]]
 file = "mods/break-all-of-the-same-block-and-more.pw.toml"
 hash = "2299c6e362bf37c920008b1b11ac09f670eefc6b76701db4d37f0caf356c8f73"
 metafile = true
@@ -44,6 +49,11 @@ hash = "a685d362a71c6cb08abf4bdd6306620df958c0bb07a211fdfdc9cb02f9463371"
 metafile = true
 
 [[files]]
+file = "mods/geckolib.pw.toml"
+hash = "853f2039732e29bee9d6a2654df5b3e7d24c65f4a2e036e80016391d7d7cc7b8"
+metafile = true
+
+[[files]]
 file = "mods/ikkatsuhakai-axe.pw.toml"
 hash = "8626a8314712af164979d11dd824a17716233dd17defb21cddb2da56b5f76c17"
 metafile = true
@@ -65,12 +75,22 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
-hash = "75e4f60939c51a401a87b20d310269b09bc1af1930f81c7820d54b94e777e9f8"
+hash = "70a4ecd9d0c04ad20aeb976c1ee28933ce48a0a1f43df42deafaeb2ad7235297"
+metafile = true
+
+[[files]]
+file = "mods/lesraisins-armor.pw.toml"
+hash = "0bcee3e13a03d5a5133270a8b846ecb8737f73a532bbc783c8a18960b8490977"
 metafile = true
 
 [[files]]
 file = "mods/libipn.pw.toml"
 hash = "5a98133891a72e041e37bc235e86d495e488387f1628fc1377e6b5169dfbb8bd"
+metafile = true
+
+[[files]]
+file = "mods/lr-tactical.pw.toml"
+hash = "a09a39ffb796f13d899f8bb0db8961e40e6d0e5e6cf73c97ba5aa03d2cefa93b"
 metafile = true
 
 [[files]]
@@ -99,6 +119,11 @@ hash = "7d8f3a08fd4332475ce3930c7fd775c6cfc044ef8c81b8368fbd7bd19ead2012"
 metafile = true
 
 [[files]]
+file = "mods/tacz-arcana.pw.toml"
+hash = "345dc003fbf60a98fabeb055cca8b7580e7cf3f2cbf8a4051bdec4d5dd5bbff2"
+metafile = true
+
+[[files]]
 file = "mods/the-twilight-forest.pw.toml"
 hash = "d1f859de9867b7433305aef1631aa22a436a4c3924474a21c0a22ab5f2093c04"
 metafile = true
@@ -106,4 +131,29 @@ metafile = true
 [[files]]
 file = "mods/timeless-and-classics-zero.pw.toml"
 hash = "849e15667d1d13988f773ceae2cc9ba8e090381d45a3815f42366b50e8258c06"
+metafile = true
+
+[[files]]
+file = "tacz/alex-kims-gunpack-tacz-gun-pack.pw.toml"
+hash = "f6da1acd3021ebe7d4acc9c08eeef6a9a42a24cbfa2f5fa513f1288ebc4d5cbf"
+metafile = true
+
+[[files]]
+file = "tacz/suffuse-gunsmoke.pw.toml"
+hash = "e0a841a3f9b7c534617536144b926c2425e0a7df73542dc12b5669b3656675d5"
+metafile = true
+
+[[files]]
+file = "tacz/tacz-charge-into-battle-reboot-pack.pw.toml"
+hash = "1e3477b050c67e7a0f5f8a3ca37fab606af14bc84795488bd30de716e7fd5a15"
+metafile = true
+
+[[files]]
+file = "tacz/tacz-classics-reborn-ccrp.pw.toml"
+hash = "99e55216b11ca9df1a523c342c9d0796ff09307072e463fb1a5a1d065eed1928"
+metafile = true
+
+[[files]]
+file = "tacz/tacz-classics-reborn.pw.toml"
+hash = "dffb6452e00c55063ae425aa742d3c144d347da9eb945bd66135043c9acf6aa7"
 metafile = true

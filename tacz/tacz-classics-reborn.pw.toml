@@ -1,0 +1,13 @@
+name = "[TACZ]classics reborn"
+filename = "1.20.1Forge-TACZ1.2.0-Arcana1.4.2-ClassicR_1.1.4.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a8ce69bd78aa76e0d284b769abbd0f273f7a8136"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9629350
+project-id = 1079169
